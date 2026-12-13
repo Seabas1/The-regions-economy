@@ -1,0 +1,6 @@
+numpy
+python-docx
+python-pptx
+osmium
+openpyxl
+lxml

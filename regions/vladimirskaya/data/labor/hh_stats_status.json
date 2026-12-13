@@ -1,0 +1,17 @@
+{
+ "status": "ready",
+ "checked_at": "2026-12-13T10:18:34.248268+00:00",
+ "url": "https://stats.hh.ru/api/v1/data/RU",
+ "reason": null,
+ "snapshot": {
+  "status": "ready",
+  "collected_at": "2026-12-13T10:18:34.248268+00:00",
+  "url": "https://stats.hh.ru/api/v1/data/RU",
+  "rows": 115,
+  "size_bytes": 10180,
+  "area_id": "1716",
+  "region": "Владимирская область",
+  "period_from": "2025-01",
+  "as_of": "2026-11"
+ }
+}

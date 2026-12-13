@@ -1,0 +1,16 @@
+{
+ "status": "ready",
+ "checked_at": "2026-12-13T10:17:55.472238+00:00",
+ "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/3300000000000",
+ "reason": null,
+ "snapshot": {
+  "status": "ready",
+  "collected_at": "2026-12-13T10:17:55.472238+00:00",
+  "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/3300000000000",
+  "rows": 5390,
+  "size_bytes": 2925881,
+  "expected": 5390,
+  "method": "regional_api",
+  "as_of": "2026-12-13"
+ }
+}

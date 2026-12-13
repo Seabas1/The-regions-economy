@@ -1,0 +1,7 @@
+{
+ "status": "failed",
+ "checked_at": "2026-12-09T23:03:15.545957+00:00",
+ "url": "https://rmsp.nalog.ru/statistics.html?fo=&level=0&ssrf=50&statDate=",
+ "reason": "страница ФНС не подтвердила выбранный регион",
+ "snapshot": null
+}

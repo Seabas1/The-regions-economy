@@ -1,0 +1,22 @@
+{
+ "source": "Банк России, справочник БИК (XML_bic.asp)",
+ "url": "https://www.cbr.ru/scripts/XML_bic.asp",
+ "date": "2026-12-13",
+ "region": "Владимирская область",
+ "code2": 33,
+ "okato_detected": "22",
+ "total_rf": 704,
+ "registered_in_region": 2,
+ "head_office_in_region": 1,
+ "banks_head_office": [
+  {
+   "name": "АО \"ВЛАДБИЗНЕСБАНК\"",
+   "bic": "042202719",
+   "inn": "3327100351"
+  }
+ ],
+ "banks_registered_elsewhere": [
+  "ООО \"Владпромбанк\""
+ ],
+ "caveat": "справочник БИК — текущие записи; статистика Росстата — срез на начало года, поэтому числа могут расходиться"
+}

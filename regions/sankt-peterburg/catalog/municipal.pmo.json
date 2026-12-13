@@ -1,0 +1,34 @@
+{
+ "id": "municipal.pmo",
+ "schema": 1,
+ "title": "Численность населения по муниципалитетам",
+ "unit": "субъект или муниципалитет на дату среза",
+ "source": {
+  "name": "Росстат, бюллетень по МО (НЦСЭД)",
+  "url": "https://repository.nsedc.ru/dataset/rsdocs-1081001400029",
+  "date": null
+ },
+ "rows": null,
+ "size_mb": null,
+ "fields": [],
+ "uses": [
+  "overview.py",
+  "finance.py",
+  "make_region_card.py"
+ ],
+ "limitations": [
+  "В наборе итог субъекта и отдельные районы и округа; итог не складывается с муниципальными строками.",
+  "Последняя попытка: в таблице не найден итог субъекта с кодом территории"
+ ],
+ "built": "2026-12-13",
+ "availability": {
+  "status": "failed",
+  "checked_at": "2026-12-13T11:01:46.377920+00:00",
+  "url": "https://repository.nsedc.ru/dataset/e7b1d341-b790-4409-91fb-99a735112116/resource/8743a6a9-9a35-4e2b-9f30-01a4fa9e5c3a/download/rsdocs_1081001400029_long_2024.csv.gz",
+  "reason": "в таблице не найден итог субъекта с кодом территории",
+  "snapshot": null,
+  "has_data": false
+ },
+ "status_file": "regions/sankt-peterburg/data/municipal/status.json",
+ "file": null
+}

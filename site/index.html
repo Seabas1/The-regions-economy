@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Экономика региона — карта и визуализация</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">ЭР</span>
+      <span class="brand-text">Экономика региона<small>открытые данные и карта</small></span>
+    </a>
+    <div class="topbar-actions">
+      <label class="region-picker">
+        <span>Регион</span>
+        <select id="region-select" aria-label="Выбрать регион"></select>
+      </label>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Переключить тему">☾ Тёмная тема</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Статистика, вакансии и OpenStreetMap</p>
+        <h1>Экономика региона на одной карте</h1>
+        <p class="lead">
+          Выберите регион: карта, вакансии, месячные ряды и показатели загружаются
+          из подготовленных данных проекта.
+        </p>
+      </div>
+      <div class="hero-meta">
+        <div id="meta-region">—</div>
+        <div id="meta-date">—</div>
+        <div id="meta-counts">—</div>
+      </div>
+    </section>
+
+    <section class="section" id="map-section" aria-labelledby="map-title">
+      <div class="section-head">
+        <h2 id="map-title">Карта и границы</h2>
+        <p>Нажмите на слой, чтобы скрыть или показать его; подписи точек открываются по клику</p>
+      </div>
+      <div class="map-layout">
+        <aside class="card map-sidebar">
+          <h3>Слои карты</h3>
+          <div id="layer-filters" class="layer-filters"></div>
+          <div class="filter-actions">
+            <button type="button" id="show-all">Показать всё</button>
+            <button type="button" id="hide-all">Скрыть всё</button>
+          </div>
+          <div class="legend">
+            <h4>Обозначения</h4>
+            <ul id="legend-list"></ul>
+          </div>
+        </aside>
+        <div class="map-wrap">
+          <div id="map" role="application" aria-label="Карта OpenStreetMap"></div>
+          <p id="map-status" class="map-status"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="all-summary-section" aria-labelledby="all-summary-title">
+      <div class="section-head">
+        <h2 id="all-summary-title">Общая сводка по регионам</h2>
+        <p>Что уже собрано по всем папкам regions/</p>
+      </div>
+      <div id="all-kpi-grid" class="kpi-grid"></div>
+      <div class="card table-wrap all-table-wrap">
+        <table id="all-regions-table">
+          <thead>
+            <tr><th>Регион</th><th>Округ</th><th>Срез</th><th>Объекты OSM</th><th>Вакансии</th><th>Города</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" id="kpi-section" aria-labelledby="kpi-title">
+      <div class="section-head">
+        <h2 id="kpi-title">Ключевые показатели</h2>
+        <p id="kpi-note">Цифры берутся из карточки региона</p>
+      </div>
+      <div id="kpi-grid" class="kpi-grid"></div>
+    </section>
+
+    <section class="section" id="vacancy-section" aria-labelledby="vacancy-title">
+      <div class="section-head">
+        <h2 id="vacancy-title">Статистика по вакансиям</h2>
+        <p>Профессии, зарплаты, опыт и работодатели по выгрузке «Работа России»</p>
+      </div>
+      <div id="vacancy-kpi-grid" class="kpi-grid"></div>
+      <div class="charts-grid vacancy-charts">
+        <article class="card chart-card">
+          <h3>Топ профессий</h3>
+          <p class="chart-sub">число объявлений по названию профессии</p>
+          <div class="chart-box"><canvas id="chart-vac-prof"></canvas></div>
+          <p class="chart-note" id="note-vac-prof"></p>
+        </article>
+        <article class="card chart-card">
+          <h3>Зарплата «от»</h3>
+          <p class="chart-sub">распределение положительных нижних границ, ₽</p>
+          <div class="chart-box"><canvas id="chart-vac-salary"></canvas></div>
+          <p class="chart-note" id="note-vac-salary"></p>
+        </article>
+        <article class="card chart-card">
+          <h3>Опыт работы</h3>
+          <p class="chart-sub">по требованиям в объявлениях</p>
+          <div class="chart-box"><canvas id="chart-vac-exp"></canvas></div>
+          <p class="chart-note" id="note-vac-exp"></p>
+        </article>
+        <article class="card chart-card">
+          <h3>Работодатели</h3>
+          <p class="chart-sub">кто чаще всего размещает объявления</p>
+          <div class="chart-box"><canvas id="chart-vac-employers"></canvas></div>
+          <p class="chart-note" id="note-vac-employers"></p>
+        </article>
+      </div>
+      <div class="card table-wrap vacancy-table-wrap">
+        <table id="vacancy-sources-table">
+          <thead><tr><th>Источник</th><th>Статус</th><th>Объявлений</th><th>С зарплатой «от»</th><th>Медиана, ₽</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" id="charts-section" aria-labelledby="charts-title">
+      <div class="section-head">
+        <h2 id="charts-title">Динамика и структура</h2>
+        <p>Графики построены по сохранённым рядам за 2025–2026 годы из папки analiz/</p>
+      </div>
+      <div class="charts-grid">
+        <article class="card chart-card">
+          <h3>hh.индекс</h3>
+          <p class="chart-sub">активных резюме на одну вакансию, HH · 2025–2026</p>
+          <div class="chart-box"><canvas id="chart-hh"></canvas></div>
+          <p class="chart-note" id="note-hh"></p>
+        </article>
+        <article class="card chart-card">
+          <h3>Просрочка по кредитам</h3>
+          <p class="chart-sub">компании и ИП, доля от общей задолженности · 2025–2026</p>
+          <div class="chart-box"><canvas id="chart-bank"></canvas></div>
+          <p class="chart-note" id="note-bank"></p>
+        </article>
+        <article class="card chart-card">
+          <h3>Оборот розницы</h3>
+          <p class="chart-sub">за календарный месяц, млн ₽ · 2025–2026</p>
+          <div class="chart-box"><canvas id="chart-retail"></canvas></div>
+          <p class="chart-note" id="note-retail"></p>
+        </article>
+        <article class="card chart-card">
+          <h3>Платные услуги</h3>
+          <p class="chart-sub">в % к тому же месяцу прошлого года · 2025–2026</p>
+          <div class="chart-box"><canvas id="chart-services"></canvas></div>
+          <p class="chart-note" id="note-services"></p>
+        </article>
+        <article class="card chart-card wide">
+          <h3>Структура экономики</h3>
+          <p class="chart-sub">доли секторов в ВРП и занятости</p>
+          <div class="chart-box"><canvas id="chart-sectors"></canvas></div>
+          <p class="chart-note" id="note-sectors"></p>
+        </article>
+        <article class="card chart-card wide">
+          <h3>Топ сфер по объявлениям</h3>
+          <p class="chart-sub">число объявлений в выгрузке «Работа России»</p>
+          <div class="chart-box"><canvas id="chart-spheres"></canvas></div>
+          <p class="chart-note" id="note-spheres"></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="sources-section" aria-labelledby="sources-title">
+      <div class="section-head">
+        <h2 id="sources-title">Источники и статус выгрузки</h2>
+        <p>Дата относится к сохранённому файлу, а не к попытке обновления</p>
+      </div>
+      <div class="card table-wrap">
+        <table id="sources-table">
+          <thead><tr><th>Набор данных</th><th>Статус</th><th>Дата данных</th><th>Строк</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      Данные: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a>,
+      Росстат, «Работа России», Банк России, ФНС, HH.
+    </p>
+    <p>
+      <a href="../README.md">О проекте</a> ·
+      <a href="README.md">Как обновить сайт</a>
+    </p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

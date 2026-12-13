@@ -1,0 +1,239 @@
+{
+ "schema": 1,
+ "built": "2026-12-13",
+ "region": {
+  "slug": "moskva",
+  "name": "Город Москва",
+  "district": "central-fed-district",
+  "district_title": "Центральный",
+  "code2": 77,
+  "trudvsem_code": "7700000000000",
+  "rosstat_match": "Москва"
+ },
+ "indicators": {
+  "area_ths_km2": 2.6,
+  "population_ths": 13149.8,
+  "population_2010_ths": 11541.1,
+  "population_change_pct": 13.9,
+  "urban_share_pct": 100,
+  "employed_ths": 8509.6,
+  "income_rub_month": 143171,
+  "wage_rub": 162572,
+  "grp_bln_rub": 32339,
+  "grp_per_capita_rub": 2463550.4,
+  "investment_bln_rub": 8118.8,
+  "investment_share_of_grp_pct": 25.1,
+  "municipalities": 132,
+  "municipal_districts": null,
+  "urban_okrugs": null
+ },
+ "sectors": {
+  "grp_pct": {
+   "primary": 0,
+   "secondary": 19.8,
+   "tertiary": 80.2
+  },
+  "employment_pct": {
+   "primary": 0.5,
+   "secondary": 21.1,
+   "tertiary": 78.4
+  }
+ },
+ "ownership": {
+  "organizations_total": 628266,
+  "organizations_private_share_pct": 90.7,
+  "organizations_state_municipal_share_pct": 1,
+  "turnover_bln_rub": 103334.5,
+  "turnover_private_share_pct": 70.6,
+  "turnover_state_municipal_share_pct": null
+ },
+ "finance": {
+  "credit_organizations": {
+   "2011": 514,
+   "2025": 184
+  },
+  "branches": {
+   "2011": 145,
+   "2025": 42
+  },
+  "deposits_mln_rub": {
+   "2011": 4945556,
+   "2025": 42889463
+  },
+  "deposits_population_mln_rub": {
+   "2011": 2404874,
+   "2025": 17968409
+  },
+  "deposits_legal_mln_rub": {
+   "2011": 2540682,
+   "2025": 24921054
+  },
+  "credits_legal_mln_rub": {
+   "2011": 3578174,
+   "2025": 28911490
+  },
+  "deposits_per_capita_rub": {
+   "2011": 208375,
+   "2025": 1366440
+  },
+  "household_deposits_per_capita_rub": {
+   "2011": 208375,
+   "2025": 1366440
+  },
+  "all_deposits_per_capita_rub": {
+   "2011": 428517,
+   "2025": 3261606
+  },
+  "deposits_population_as_of": {
+   "2011": "2011-01-01",
+   "2025": "2024-01-01"
+  },
+  "bank_of_russia": {},
+  "sberbank_deposits_mln_rub": 6249457,
+  "sberbank_share_of_population_deposits_pct": 34.8,
+  "osm_objects": {
+   "banks": 0,
+   "atms": 0
+  },
+  "bank_to_atm_ratio": null,
+  "top_brands": []
+ },
+ "cbr": {},
+ "labor": {
+  "vacancies": null,
+  "with_salary_share": null,
+  "salary_rub": {
+   "min": null,
+   "q1": null,
+   "median": null,
+   "mean": null,
+   "q3": null,
+   "max": null
+  },
+  "vacancies_above_100k": null,
+  "spheres": 0,
+  "top_spheres": [],
+  "top_professions": [],
+  "hh": null,
+  "hh_stats": {}
+ },
+ "goods": {
+  "shops": 0,
+  "services": 0,
+  "production_objects": 0,
+  "industry_bln_rub": 14592,
+  "manufacturing_bln_rub": 12840,
+  "manufacturing_share_of_industry_pct": 88,
+  "agriculture_bln_rub": 3.6,
+  "retail_bln_rub": 7506.4,
+  "industry_to_retail_ratio": 1.94,
+  "shop_to_production_ratio": null,
+  "sme": {},
+  "rosstat_market": {},
+  "top_cities": [],
+  "top3_cities_shop_share_pct": null
+ },
+ "municipal": {},
+ "source_status": {
+  "vacancies": {
+   "status": "missing",
+   "snapshot": null,
+   "has_data": false
+  },
+  "cbr": {
+   "status": "missing",
+   "snapshot": null,
+   "has_data": false
+  },
+  "cbr_series": {
+   "status": "missing",
+   "snapshot": null,
+   "has_data": false
+  },
+  "sme": {
+   "status": "missing",
+   "snapshot": null,
+   "has_data": false
+  },
+  "hh": {
+   "status": "missing",
+   "snapshot": null,
+   "has_data": false
+  },
+  "hh_stats": {
+   "status": "missing",
+   "snapshot": null,
+   "has_data": false
+  },
+  "pmo": {
+   "status": "missing",
+   "snapshot": null,
+   "has_data": false
+  },
+  "rosstat_market": {
+   "status": "missing",
+   "snapshot": null,
+   "has_data": false
+  }
+ },
+ "cards": {
+  "analiz.summary": "analiz.summary.json",
+  "cbr.credit_orgs": "cbr.credit_orgs.json",
+  "cbr.series": "cbr.series.json",
+  "fns.sme": "fns.sme.json",
+  "labor.hh": "labor.hh.json",
+  "labor.hh_stats": "labor.hh_stats.json",
+  "labor.vacancies": "labor.vacancies.json",
+  "municipal.pmo": "municipal.pmo.json",
+  "osm.boundary": "osm.boundary.json",
+  "osm.objects": "osm.objects.json",
+  "rosstat.market": "rosstat.market.json",
+  "rosstat.tables": "rosstat.tables.json"
+ },
+ "sources": [
+  {
+   "name": "Росстат, «Регионы России — 2025»",
+   "url": "https://rosstat.gov.ru/folder/210/document/13204"
+  },
+  {
+   "name": "Портал «Работа в России» (API)",
+   "url": "https://opendata.trudvsem.ru"
+  },
+  {
+   "name": "OpenStreetMap (Geofabrik)",
+   "url": "https://download.geofabrik.de/russia/central-fed-district-latest.osm.pbf"
+  },
+  {
+   "name": "Nominatim (граница региона)",
+   "url": "https://nominatim.openstreetmap.org"
+  },
+  {
+   "name": "Банк России, справочник БИК",
+   "url": "https://www.cbr.ru/scripts/XML_bic.asp"
+  },
+  {
+   "name": "Банк России, вклады и кредиты",
+   "url": "https://www.cbr.ru/statistics/bank_sector/sors/"
+  },
+  {
+   "name": "ФНС, реестр МСП",
+   "url": "https://rmsp.nalog.ru/statistics.html"
+  },
+  {
+   "name": "Росстат, региональный мониторинг торговли и услуг (НЦСЭД)",
+   "url": "https://repository.nsedc.ru/dataset/rsdocs-1421000210037"
+  },
+  {
+   "name": "HH.ru (API вакансий)",
+   "url": "https://api.hh.ru/vacancies"
+  },
+  {
+   "name": "hh Статистика, публичная аналитика рынка труда",
+   "url": "https://stats.hh.ru/"
+  },
+  {
+   "name": "Росстат, население по муниципалитетам",
+   "url": "https://rosstat.gov.ru/compendium/document/13282"
+  }
+ ]
+}

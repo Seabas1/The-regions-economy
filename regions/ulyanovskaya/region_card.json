@@ -1,0 +1,232 @@
+{
+ "schema": 1,
+ "built": "2026-12-09",
+ "region": {
+  "slug": "ulyanovskaya",
+  "name": "Ульяновская область",
+  "district": "volga-fed-district",
+  "district_title": "Приволжский",
+  "code2": 73,
+  "trudvsem_code": "7300000000000",
+  "rosstat_match": "Ульяновская область"
+ },
+ "indicators": {
+  "area_ths_km2": 37.2,
+  "population_ths": 1172.8,
+  "population_2010_ths": 1290.5,
+  "population_change_pct": -9.1,
+  "urban_share_pct": 77.2,
+  "employed_ths": 556.1,
+  "income_rub_month": 42563,
+  "wage_rub": 59743,
+  "grp_bln_rub": 674,
+  "grp_per_capita_rub": 572384.2,
+  "investment_bln_rub": 143,
+  "investment_share_of_grp_pct": 21.2,
+  "municipalities": 167,
+  "municipal_districts": 21,
+  "urban_okrugs": 3
+ },
+ "sectors": {
+  "grp_pct": {
+   "primary": 9.6,
+   "secondary": 31.2,
+   "tertiary": 59.2
+  },
+  "employment_pct": {
+   "primary": 6.6,
+   "secondary": 33.1,
+   "tertiary": 60.3
+  }
+ },
+ "ownership": {
+  "organizations_total": 22163,
+  "organizations_private_share_pct": 82.1,
+  "organizations_state_municipal_share_pct": 10,
+  "turnover_bln_rub": 747,
+  "turnover_private_share_pct": 90.6,
+  "turnover_state_municipal_share_pct": 1.6
+ },
+ "finance": {
+  "credit_organizations": {
+   "2011": 4,
+   "2025": 1
+  },
+  "branches": {
+   "2011": 22,
+   "2025": 2
+  },
+  "deposits_mln_rub": {
+   "2011": 50230,
+   "2025": 297722
+  },
+  "deposits_population_mln_rub": {
+   "2011": 45055,
+   "2025": 258382
+  },
+  "deposits_legal_mln_rub": {
+   "2011": 5175,
+   "2025": 39340
+  },
+  "credits_legal_mln_rub": {
+   "2011": 47424,
+   "2025": 91961
+  },
+  "deposits_per_capita_rub": {
+   "2011": 34913,
+   "2025": 220312
+  },
+  "sberbank_deposits_mln_rub": 158829,
+  "sberbank_share_of_population_deposits_pct": 61.5,
+  "osm_objects": {
+   "banks": 144,
+   "atms": 193
+  },
+  "bank_to_atm_ratio": 0.75,
+  "top_brands": [
+   {
+    "brand": "Сбербанк",
+    "objects": 134
+   },
+   {
+    "brand": "ВТБ",
+    "objects": 23
+   },
+   {
+    "brand": "Россельхозбанк",
+    "objects": 22
+   },
+   {
+    "brand": "Промсвязьбанк",
+    "objects": 16
+   },
+   {
+    "brand": "Альфа-Банк",
+    "objects": 15
+   }
+  ]
+ },
+ "labor": {
+  "vacancies": 3181,
+  "with_salary_share": 0.996,
+  "salary_rub": {
+   "min": 2709,
+   "q1": 27891,
+   "median": 35000,
+   "mean": 41460,
+   "q3": 49700,
+   "max": 280000
+  },
+  "vacancies_above_100k": 43,
+  "spheres": 34,
+  "top_spheres": [
+   {
+    "sphere": "Образование, наука",
+    "vacancies": 469,
+    "median_salary": 27093
+   },
+   {
+    "sphere": "Здравоохранение и социальное обеспечение",
+    "vacancies": 412,
+    "median_salary": 35000
+   },
+   {
+    "sphere": "Продажи, закупки, снабжение, торговля",
+    "vacancies": 384,
+    "median_salary": 40000
+   },
+   {
+    "sphere": "Производство",
+    "vacancies": 374,
+    "median_salary": 50000
+   },
+   {
+    "sphere": "ЖКХ, эксплуатация",
+    "vacancies": 168,
+    "median_salary": 35000
+   }
+  ],
+  "top_professions": [
+   {
+    "profession": "продавец-кассир",
+    "vacancies": 99
+   },
+   {
+    "profession": "дворник",
+    "vacancies": 83
+   },
+   {
+    "profession": "подсобный рабочий",
+    "vacancies": 50
+   },
+   {
+    "profession": "пекарь",
+    "vacancies": 48
+   },
+   {
+    "profession": "повар",
+    "vacancies": 45
+   }
+  ]
+ },
+ "goods": {
+  "shops": 1254,
+  "services": 195,
+  "production_objects": 30,
+  "industry_bln_rub": 634.8,
+  "manufacturing_bln_rub": 548,
+  "manufacturing_share_of_industry_pct": 86.3,
+  "agriculture_bln_rub": 75.2,
+  "retail_bln_rub": 304.9,
+  "industry_to_retail_ratio": 2.08,
+  "shop_to_production_ratio": 41.8,
+  "top_cities": [
+   {
+    "city": "Ульяновск",
+    "shops": 532
+   },
+   {
+    "city": "Димитровград",
+    "shops": 139
+   },
+   {
+    "city": "Октябрьский",
+    "shops": 114
+   },
+   {
+    "city": "Новоульяновск",
+    "shops": 66
+   },
+   {
+    "city": "Чердаклы",
+    "shops": 42
+   }
+  ],
+  "top3_cities_shop_share_pct": 62.6
+ },
+ "cards": {
+  "rosstat.tables": "rosstat.tables.json",
+  "labor.vacancies": "labor.vacancies.json",
+  "osm.objects": "osm.objects.json",
+  "osm.boundary": "osm.boundary.json",
+  "analiz.summary": "analiz.summary.json"
+ },
+ "sources": [
+  {
+   "name": "Росстат, «Регионы России — 2025»",
+   "url": "https://rosstat.gov.ru/folder/210/document/13204"
+  },
+  {
+   "name": "Портал «Работа в России» (API)",
+   "url": "https://opendata.trudvsem.ru"
+  },
+  {
+   "name": "OpenStreetMap (Geofabrik)",
+   "url": "https://download.geofabrik.de/russia/volga-fed-district-latest.osm.pbf"
+  },
+  {
+   "name": "Nominatim (граница региона)",
+   "url": "https://nominatim.openstreetmap.org"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "status": "ready",
+ "checked_at": "2026-12-13T10:18:05.148161+00:00",
+ "url": "https://www.cbr.ru/statistics/bank_sector/sors/",
+ "reason": null,
+ "snapshot": {
+  "status": "ready",
+  "collected_at": "2026-12-13T10:18:05.148161+00:00",
+  "url": "https://www.cbr.ru/statistics/bank_sector/sors/",
+  "rows": 277,
+  "size_bytes": 41796,
+  "as_of": "2026-11-01"
+ }
+}

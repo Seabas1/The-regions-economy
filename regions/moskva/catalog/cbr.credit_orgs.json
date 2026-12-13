@@ -1,0 +1,26 @@
+{
+ "id": "cbr.credit_orgs",
+ "schema": 1,
+ "title": "Кредитные организации (справочник БИК)",
+ "unit": "запись БИК",
+ "source": {
+  "name": "Банк России",
+  "url": "https://www.cbr.ru/scripts/XML_bic.asp",
+  "date": null
+ },
+ "rows": null,
+ "size_mb": null,
+ "fields": [],
+ "uses": [
+  "make_region_card.py"
+ ],
+ "limitations": [],
+ "built": "2026-12-13",
+ "availability": {
+  "status": "missing",
+  "snapshot": null,
+  "has_data": false
+ },
+ "status_file": null,
+ "file": null
+}

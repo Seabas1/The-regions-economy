@@ -1,0 +1,29 @@
+{
+ "id": "cbr.series",
+ "schema": 1,
+ "title": "Вклады физлиц и задолженность юрлиц и ИП",
+ "unit": "показатель на отчётную дату",
+ "source": {
+  "name": "Банк России, привлечённые и размещённые средства",
+  "url": "https://www.cbr.ru/statistics/bank_sector/sors/",
+  "date": null
+ },
+ "rows": null,
+ "size_mb": null,
+ "fields": [],
+ "uses": [
+  "finance.py",
+  "make_region_card.py"
+ ],
+ "limitations": [
+  "Остатки, млн руб. Вклады без эскроу; кредиты включают юридических лиц-резидентов и ИП."
+ ],
+ "built": "2026-12-13",
+ "availability": {
+  "status": "missing",
+  "snapshot": null,
+  "has_data": false
+ },
+ "status_file": null,
+ "file": null
+}

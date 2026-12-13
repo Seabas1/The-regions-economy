@@ -1,0 +1,16 @@
+{
+ "status": "unavailable",
+ "checked_at": "2026-12-13T10:18:18.168348+00:00",
+ "url": "https://api.hh.ru/vacancies",
+ "reason": "{\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1797157098025641109a7c9eb50c7003\"}",
+ "snapshot": null,
+ "source": "HH.ru (api.hh.ru)",
+ "region": "Владимирская область",
+ "token_env": false,
+ "available": false,
+ "http": 403,
+ "area_id": "1716",
+ "found": null,
+ "collected": 0,
+ "pages_read": 0
+}

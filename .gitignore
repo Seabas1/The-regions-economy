@@ -1,0 +1,36 @@
+# Пример (чужая работа) в репозиторий не входит
+_образец/
+
+# Крупные файлы, которые восстанавливаются скриптами заново:
+# общий кэш источников (сборник Росстата, выгрузка OSM по округу)
+shared/rosstat/*.rar
+shared/rosstat/*.pdf
+shared/rosstat/Region_Pokaz_2025/
+shared/osm/*.pbf
+shared/osm/_cache_07deg/
+# сырые ответы API и служебные артефакты
+regions/*/data/labor/vacancies_raw.json
+~$*
+/Экономика регионов.pptx
+__pycache__/
+*.py[cod]
+_checks*.json
+preview*/
+pv*/
+*.log
+assets/
+.tools/
+tools/
+skills/
+/Контекст-OpenCode-*.md
+/regions/*/screens/
+# результаты прогонов пайплайна (манифесты можно хранить — они маленькие)
+runs/*.json
+shared/osm/*.seg*
+shared/osm/*.part
+shared/trudvsem/*.csv
+shared/trudvsem/*.csv.gz
+shared/trudvsem/*.json
+shared/trudvsem/*.part
+shared/trudvsem/*.ranges/
+shared/municipal/*.xlsx

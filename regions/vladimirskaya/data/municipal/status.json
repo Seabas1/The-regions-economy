@@ -1,0 +1,14 @@
+{
+ "status": "ready",
+ "checked_at": "2026-12-13T10:18:47.522876+00:00",
+ "url": "https://repository.nsedc.ru/dataset/e7b1d341-b790-4409-91fb-99a735112116/resource/8743a6a9-9a35-4e2b-9f30-01a4fa9e5c3a/download/rsdocs_1081001400029_long_2024.csv.gz",
+ "reason": null,
+ "snapshot": {
+  "status": "ready",
+  "collected_at": "2026-12-13T10:18:47.522876+00:00",
+  "url": "https://repository.nsedc.ru/dataset/e7b1d341-b790-4409-91fb-99a735112116/resource/8743a6a9-9a35-4e2b-9f30-01a4fa9e5c3a/download/rsdocs_1081001400029_long_2024.csv.gz",
+  "rows": 22,
+  "size_bytes": 6373,
+  "as_of": "2024-01-01"
+ }
+}

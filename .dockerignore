@@ -1,0 +1,14 @@
+**
+!requirements.txt
+!config/
+!config/**
+!scripts/
+!scripts/**
+!site/
+!site/index.html
+!site/app.js
+!site/styles.css
+!site/data.js
+!site/build_data.py
+scripts/**/__pycache__/
+scripts/**/*.pyc

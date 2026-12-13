@@ -1,0 +1,14 @@
+{
+ "status": "ready",
+ "checked_at": "2026-12-13T10:18:06.477461+00:00",
+ "url": "https://rmsp.nalog.ru/statistics.html?fo=&level=0&ssrf=33&statDate=",
+ "reason": null,
+ "snapshot": {
+  "status": "ready",
+  "collected_at": "2026-12-13T10:18:06.477461+00:00",
+  "url": "https://rmsp.nalog.ru/statistics.html?fo=&level=0&ssrf=33&statDate=",
+  "rows": 4,
+  "size_bytes": 193,
+  "as_of": "2026-12-10"
+ }
+}

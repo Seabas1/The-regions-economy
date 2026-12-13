@@ -1,0 +1,15 @@
+{
+ "status": "unavailable",
+ "checked_at": "2026-12-09T22:53:36.111116+00:00",
+ "url": "https://rosstat.gov.ru/compendium/document/13282",
+ "reason": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+ "snapshot": {
+  "status": "ready",
+  "collected_at": "2026-12-09T21:42:17.078733+00:00",
+  "url": "https://repository.nsedc.ru/dataset/e7b1d341-b790-4409-91fb-99a735112116/resource/8743a6a9-9a35-4e2b-9f30-01a4fa9e5c3a/download/rsdocs_1081001400029_long_2024.csv.gz",
+  "rows": 42,
+  "as_of": "2024-01-01",
+  "size_bytes": 12137
+ },
+ "kept_snapshot": true
+}

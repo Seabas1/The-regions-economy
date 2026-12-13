@@ -1,0 +1,7 @@
+{
+ "status": "failed",
+ "checked_at": "2026-12-13T11:01:32.055274+00:00",
+ "url": "https://opendata.trudvsem.ru/csv/vacancy_5.csv",
+ "reason": "'|' expected after '\"'",
+ "snapshot": null
+}

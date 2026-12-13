@@ -1,0 +1,15 @@
+{
+ "status": "failed",
+ "checked_at": "2026-12-09T22:52:40.462934+00:00",
+ "url": "https://rmsp.nalog.ru/statistics.html?fo=&level=0&ssrf=64&statDate=",
+ "reason": "страница ФНС не подтвердила выбранный регион",
+ "snapshot": {
+  "status": "ready",
+  "collected_at": "2026-12-09T21:47:19.216873+00:00",
+  "url": "https://rmsp.nalog.ru/statistics.html?fo=&level=0&ssrf=64&statDate=",
+  "rows": 4,
+  "size_bytes": 194,
+  "as_of": "2026-11-10"
+ },
+ "kept_snapshot": true
+}

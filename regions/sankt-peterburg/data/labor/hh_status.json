@@ -1,0 +1,15 @@
+{
+ "status": "unavailable",
+ "checked_at": "2026-12-13T11:01:38.157635+00:00",
+ "url": "https://api.hh.ru/vacancies",
+ "reason": "справочник регионов HH недоступен или регион не найден: регион не найден в справочнике HH",
+ "snapshot": null,
+ "source": "HH.ru (api.hh.ru)",
+ "region": "Город Санкт-Петербург",
+ "token_env": false,
+ "available": false,
+ "http": 200,
+ "area_id": null,
+ "found": null,
+ "collected": 0
+}

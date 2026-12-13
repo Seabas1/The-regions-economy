@@ -1,0 +1,29 @@
+{
+ "id": "rosstat.market",
+ "schema": 1,
+ "title": "Оперативные ряды розничной торговли и платных услуг",
+ "unit": "региональный показатель за месяц или с начала года",
+ "source": {
+  "name": "Росстат, мониторинг (НЦСЭД)",
+  "url": "https://repository.nsedc.ru/dataset/rsdocs-1421000210037",
+  "date": null
+ },
+ "rows": null,
+ "size_mb": null,
+ "fields": [],
+ "uses": [
+  "goods.py",
+  "make_region_card.py"
+ ],
+ "limitations": [
+  "Рублёвый оборот в текущих ценах отделён от индекса в сопоставимых ценах. Выпуски могут уточняться."
+ ],
+ "built": "2026-12-13",
+ "availability": {
+  "status": "missing",
+  "snapshot": null,
+  "has_data": false
+ },
+ "status_file": null,
+ "file": null
+}

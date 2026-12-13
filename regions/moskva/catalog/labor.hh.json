@@ -1,0 +1,40 @@
+{
+ "id": "labor.hh",
+ "schema": 1,
+ "title": "Вакансии HH.ru — второй источник спроса на труд",
+ "source": {
+  "name": "HH.ru (api.hh.ru)",
+  "url": "https://api.hh.ru/vacancies",
+  "license": "по условиям API HH",
+  "date": null
+ },
+ "file": null,
+ "status_file": null,
+ "unit": "одна вакансия (объявление работодателя)",
+ "rows": null,
+ "why": "отдельный срез объявлений коммерческой площадки",
+ "how": [
+  "parse_vacancies_hh.py — определяет регион в справочнике /areas, листает /vacancies по 100 записей на страницу"
+ ],
+ "coverage": {
+  "available": null,
+  "http": null,
+  "found_on_site": null,
+  "collected": null
+ },
+ "quality": {},
+ "limitations": [
+  "публичный API HH отдаёт 403 без зарегистрированного User-Agent и токена: нужны HH_USER_AGENT и HH_TOKEN",
+  "скрипт не роняет пайплайн: при отказе он пишет статус, а не пустой файл",
+  "даже при доступе читается не больше 20 страниц по 100 вакансий"
+ ],
+ "uses": [
+  "labor.py"
+ ],
+ "built": "2026-12-13",
+ "availability": {
+  "status": "missing",
+  "snapshot": null,
+  "has_data": false
+ }
+}

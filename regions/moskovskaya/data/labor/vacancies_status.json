@@ -1,0 +1,7 @@
+{
+ "status": "unavailable",
+ "checked_at": "2026-12-09T23:02:40.465138+00:00",
+ "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/5000000000000",
+ "reason": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>; <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+ "snapshot": null
+}

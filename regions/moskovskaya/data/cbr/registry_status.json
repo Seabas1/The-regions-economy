@@ -1,0 +1,14 @@
+{
+ "status": "ready",
+ "checked_at": "2026-12-09T23:03:11.418301+00:00",
+ "url": "https://www.cbr.ru/scripts/XML_bic.asp",
+ "reason": null,
+ "snapshot": {
+  "status": "ready",
+  "collected_at": "2026-12-09T23:03:11.418301+00:00",
+  "url": "https://www.cbr.ru/scripts/XML_bic.asp",
+  "rows": 10,
+  "size_bytes": 704,
+  "as_of": "2026-12-10"
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "id": "labor.hh",
+ "schema": 1,
+ "title": "Вакансии HH.ru — второй источник спроса на труд",
+ "source": {
+  "name": "HH.ru (api.hh.ru)",
+  "url": "https://api.hh.ru/vacancies",
+  "license": "по условиям API HH",
+  "date": null
+ },
+ "file": null,
+ "status_file": "regions/saratovskaya/data/labor/hh_status.json",
+ "unit": "одна вакансия (объявление работодателя)",
+ "rows": null,
+ "why": "отдельный срез объявлений коммерческой площадки",
+ "how": [
+  "parse_vacancies_hh.py — определяет регион в справочнике /areas, листает /vacancies по 100 записей на страницу"
+ ],
+ "coverage": {
+  "available": false,
+  "http": 403,
+  "found_on_site": null,
+  "collected": 0
+ },
+ "quality": {},
+ "limitations": [
+  "публичный API HH отдаёт 403 без зарегистрированного User-Agent и токена: нужны HH_USER_AGENT и HH_TOKEN",
+  "скрипт не роняет пайплайн: при отказе он пишет статус, а не пустой файл",
+  "даже при доступе читается не больше 20 страниц по 100 вакансий",
+  "Последняя попытка: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17968482644848a6e71a0639c7580004\"}"
+ ],
+ "uses": [
+  "labor.py"
+ ],
+ "built": "2026-12-10",
+ "availability": {
+  "source": "HH.ru (api.hh.ru)",
+  "url": "https://api.hh.ru/vacancies",
+  "checked_at": "2026-12-09 23:31",
+  "region": "Саратовская область",
+  "token_env": false,
+  "available": false,
+  "http": 403,
+  "reason": "{\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17968482644848a6e71a0639c7580004\"}",
+  "area_id": "1596",
+  "found": null,
+  "collected": 0,
+  "pages_read": 0,
+  "hint": "нужен зарегистрированный User-Agent приложения и токен: задайте HH_USER_AGENT и HH_TOKEN в окружении",
+  "status": "unavailable",
+  "snapshot": null,
+  "has_data": false
+ }
+}

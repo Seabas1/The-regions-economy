@@ -1,0 +1,15 @@
+{
+ "source": "HH.ru (api.hh.ru)",
+ "url": "https://api.hh.ru/vacancies",
+ "checked_at": "2026-12-09 23:31",
+ "region": "Саратовская область",
+ "token_env": false,
+ "available": false,
+ "http": 403,
+ "reason": "{\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17968482644848a6e71a0639c7580004\"}",
+ "area_id": "1596",
+ "found": null,
+ "collected": 0,
+ "pages_read": 0,
+ "hint": "нужен зарегистрированный User-Agent приложения и токен: задайте HH_USER_AGENT и HH_TOKEN в окружении"
+}
