@@ -30,7 +30,7 @@ CANDIDATES = [
     [r"C:\Program Files\7-Zip\7z.exe", "x", "-y", "-o{work}", ARCHIVE],
     [r"C:\Program Files\WinRAR\UnRAR.exe", "x", "-y", ARCHIVE, "{work}" + os.sep],
     ["unrar", "x", "-y", ARCHIVE, "{work}" + os.sep],
-    ["unar", "-f", "-o", "{work}", ARCHIVE],
+    ["7zz", "x", "-y", "-o{work}", ARCHIVE],
     ["tar", "-xf", ARCHIVE, "-C", "{work}"],
 ]
 
@@ -56,4 +56,4 @@ for template in CANDIDATES:
         print("   получено %d из %d разделов (код %d): %s" % (
             len(CHAPTERS & extracted.keys()), len(CHAPTERS), result.returncode, result.stderr[:200]))
 
-raise SystemExit("не удалось распаковать архив: установите 7-Zip, WinRAR или unar")
+raise SystemExit("не удалось распаковать архив: установите 7-Zip или WinRAR")
