@@ -30,7 +30,6 @@ CANDIDATES = [
     [r"C:\Program Files\7-Zip\7z.exe", "x", "-y", "-o{work}", ARCHIVE],
     [r"C:\Program Files\WinRAR\UnRAR.exe", "x", "-y", ARCHIVE, "{work}" + os.sep],
     ["unrar", "x", "-y", ARCHIVE, "{work}" + os.sep],
-    ["7zz", "x", "-y", "-o{work}", ARCHIVE],
     ["tar", "-xf", ARCHIVE, "-C", "{work}"],
 ]
 
